@@ -1,0 +1,33 @@
+# ── Python / Django ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+venv/
+.venv/
+env/
+*.egg-info/
+
+# Variables de entorno (contienen credenciales sensibles)
+.env
+
+# Django
+*.sqlite3
+media/
+staticfiles/
+
+# ── Node / Vite ───────────────────────────────────────────────────────────
+node_modules/
+dist/
+.vite/
+
+# ── IDEs ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Sistema operativo ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
