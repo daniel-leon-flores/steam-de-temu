@@ -156,7 +156,23 @@ GameVault es una aplicación web CRUD desarrollada para gestionar un catálogo d
 
 ## Evidencias / Capturas de pantalla
 
-> Agrega aquí capturas de pantalla del sistema en funcionamiento.
+### Registrar videojuego
+
+| Modal de registro | Confirmación (toast) |
+|---|---|
+| ![Modal de registro](evidences/create/create-modal.png) | ![Toast de registro exitoso](evidences/create/create-action.png) |
+
+### Editar videojuego
+
+| Modal de edición | Confirmación (toast) |
+|---|---|
+| ![Modal de edición](evidences/update/update-modal.png) | ![Toast de edición exitosa](evidences/update/update-action.png) |
+
+### Eliminar videojuego
+
+| Modal de confirmación | Confirmación (toast) |
+|---|---|
+| ![Modal de eliminación](evidences/delete/delete-modal.png) | ![Toast de eliminación exitosa](evidences/delete/delete-action.png) |
 
 ---
 
