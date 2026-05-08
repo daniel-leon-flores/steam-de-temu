@@ -1,8 +1,8 @@
-# GameVault — Sistema de Gestión de Videojuegos
+# Steam de temu
 
 ## Descripción
 
-GameVault es una aplicación web CRUD desarrollada para gestionar un catálogo de videojuegos. Permite registrar, consultar, editar y eliminar videojuegos con información de nombre, nivel de dificultad, precio y categoría. La interfaz presenta los niveles de dificultad con badges de colores para una lectura rápida y visual.
+Esta es una aplicación web CRUD desarrollada para gestionar un catálogo de videojuegos. Permite registrar, consultar, editar y eliminar videojuegos con información de nombre, nivel de dificultad, precio y categoría. La interfaz presenta los niveles de dificultad con badges de colores para una lectura rápida y visual.
 
 ---
 
